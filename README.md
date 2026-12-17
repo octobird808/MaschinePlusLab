@@ -1,2 +1,29 @@
-# MaschinePlusLab
-Community-driven research and AI-assisted workflow extensions for Native Instruments Maschine+
+# Maschine+ Lab
+
+Independent field notes for musicians and AI assistants working with Native Instruments Maschine+ in standalone mode. [Deutsch](DE.md)
+
+**First milestone** — TAL-NoiseMaker appeared in **User → Instruments → NoiseMaker** with artwork and playable presets. The hardware displayed waveform names, modulation destinations and switch states. The most useful diagnostic was to check scanning, loading, preset recall and artwork separately.
+
+| What are you trying to do? | Start here |
+|---|---|
+| Diagnose a silent or missing Linux instrument | [NoiseMaker case study](NOISEMAKER.md) |
+| Design eight-knob pages with section headings | [Our NKS mapping](mapping.json) |
+| Compare discrete parameter names and choices | [Display lookup table](labels.json) |
+| Investigate MIDI recording independently of monitoring | [MCP observations and test matrix](MIDI.md) |
+| Give an AI assistant context | [Agent instructions](AGENTS.md) |
+
+## Ask an assistant
+
+Paste the repository URL followed by this prompt into an assistant with repository access.
+
+> Read README.md and AGENTS.md, then open the linked files for my task. Identify which findings match my hardware and software versions. Separate measured results from hypotheses. Give me the smallest read-only diagnostic first. Tell me what observation would change your conclusion. Do not modify my device or project.
+
+## Test environment
+
+One Maschine+ running NativeOS-MAS 2.4.0, Maschine 3.7.3 (R0), Linux x86_64, Advanced Features enabled. NoiseMaker tests used TAL-NoiseMaker 5.0.6 Linux VST3. Results apply to that combination. A desktop installation or another build may behave differently.
+
+This is a research notebook. It contains no installer, patched binaries, commercial content, preset files or device dumps. Obtain the instrument and presets from their publishers. Keep an untouched copy of every original. This project is independent of Native Instruments, TAL and Ocean Swift.
+
+## Contributing observations
+
+Include hardware, software versions, format, the smallest steps that reproduce the observation, expected and actual results, and how you restored the previous state. Remove credentials, hostnames, session IDs, serial numbers and personal paths before posting.

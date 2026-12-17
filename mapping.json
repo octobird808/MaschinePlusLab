@@ -1,0 +1,580 @@
+{
+  "ni8": [
+    [
+      {
+        "autoname": false,
+        "id": 3,
+        "name": "Cutoff",
+        "vflag": false,
+        "section": "Filter"
+      },
+      {
+        "autoname": false,
+        "id": 4,
+        "name": "Reso",
+        "vflag": false
+      },
+      {
+        "autoname": false,
+        "id": 6,
+        "name": "Contour",
+        "vflag": false
+      },
+      {
+        "autoname": false,
+        "id": 77,
+        "name": "Drive",
+        "vflag": false
+      },
+      {
+        "autoname": false,
+        "id": 11,
+        "name": "Attack",
+        "vflag": false,
+        "section": "Amp"
+      },
+      {
+        "autoname": false,
+        "id": 12,
+        "name": "Decay",
+        "vflag": false
+      },
+      {
+        "autoname": false,
+        "id": 13,
+        "name": "Sustain",
+        "vflag": false
+      },
+      {
+        "autoname": false,
+        "id": 14,
+        "name": "Release",
+        "vflag": false
+      }
+    ],
+    [
+      {
+        "autoname": false,
+        "id": 7,
+        "name": "Attack",
+        "vflag": false,
+        "section": "Filter Env"
+      },
+      {
+        "autoname": false,
+        "id": 8,
+        "name": "Decay",
+        "vflag": false
+      },
+      {
+        "autoname": false,
+        "id": 9,
+        "name": "Sustain",
+        "vflag": false
+      },
+      {
+        "autoname": false,
+        "id": 10,
+        "name": "Release",
+        "vflag": false
+      },
+      {
+        "autoname": false,
+        "id": 2,
+        "name": "Type",
+        "vflag": false,
+        "section": "Filter"
+      },
+      {
+        "autoname": false,
+        "id": 5,
+        "name": "Keytrack",
+        "vflag": false
+      },
+      {
+        "autoname": false,
+        "id": 54,
+        "name": "Velocity",
+        "vflag": false
+      },
+      {
+        "autoname": false,
+        "id": 53,
+        "name": "Vel.Env",
+        "vflag": false
+      }
+    ],
+    [
+      {
+        "autoname": false,
+        "id": 15,
+        "name": "Osc1",
+        "vflag": false,
+        "section": "Mixer"
+      },
+      {
+        "autoname": false,
+        "id": 16,
+        "name": "Osc2",
+        "vflag": false
+      },
+      {
+        "autoname": false,
+        "id": 17,
+        "name": "Sub",
+        "vflag": false
+      },
+      {
+        "autoname": false,
+        "id": 1,
+        "name": "Volume",
+        "vflag": false
+      },
+      {
+        "autoname": false,
+        "id": 66,
+        "name": "Highpass",
+        "vflag": false,
+        "section": "Master"
+      },
+      {
+        "autoname": false,
+        "id": 67,
+        "name": "Detune",
+        "vflag": false
+      },
+      {
+        "autoname": false,
+        "id": 68,
+        "name": "Noise",
+        "vflag": false
+      },
+      {
+        "autoname": false,
+        "id": 65,
+        "name": "Crush",
+        "vflag": false
+      }
+    ],
+    [
+      {
+        "autoname": false,
+        "id": 23,
+        "name": "Wave",
+        "vflag": false,
+        "section": "Osc 1"
+      },
+      {
+        "autoname": false,
+        "id": 19,
+        "name": "Tune",
+        "vflag": false
+      },
+      {
+        "autoname": false,
+        "id": 21,
+        "name": "Fine",
+        "vflag": false
+      },
+      {
+        "autoname": false,
+        "id": 38,
+        "name": "Width",
+        "vflag": false
+      },
+      {
+        "autoname": false,
+        "id": 24,
+        "name": "Wave",
+        "vflag": false,
+        "section": "Osc 2"
+      },
+      {
+        "autoname": false,
+        "id": 20,
+        "name": "Tune",
+        "vflag": false
+      },
+      {
+        "autoname": false,
+        "id": 22,
+        "name": "Fine",
+        "vflag": false
+      },
+      {
+        "autoname": false,
+        "id": 36,
+        "name": "FM",
+        "vflag": false
+      }
+    ],
+    [
+      {
+        "autoname": false,
+        "id": 39,
+        "name": "Phase1",
+        "vflag": false,
+        "section": "Osc Link"
+      },
+      {
+        "autoname": false,
+        "id": 37,
+        "name": "Phase2",
+        "vflag": false
+      },
+      {
+        "autoname": false,
+        "id": 25,
+        "name": "Sync",
+        "vflag": false
+      },
+      {
+        "autoname": false,
+        "id": 57,
+        "name": "RingMod",
+        "vflag": false
+      },
+      {
+        "autoname": false,
+        "id": 18,
+        "name": "Master",
+        "vflag": false,
+        "section": "Tuning"
+      },
+      {
+        "autoname": false,
+        "id": 40,
+        "name": "Transpose",
+        "vflag": false
+      },
+      {
+        "autoname": false,
+        "id": 56,
+        "name": "Bend",
+        "vflag": false
+      },
+      {
+        "autoname": false,
+        "id": 55,
+        "name": "BendCut",
+        "vflag": false
+      }
+    ],
+    [
+      {
+        "autoname": false,
+        "id": 26,
+        "name": "Wave",
+        "vflag": false,
+        "section": "LFO 1"
+      },
+      {
+        "autoname": false,
+        "id": 28,
+        "name": "Rate",
+        "vflag": false
+      },
+      {
+        "autoname": false,
+        "id": 30,
+        "name": "Amount",
+        "vflag": false
+      },
+      {
+        "autoname": false,
+        "id": 32,
+        "name": "Target",
+        "vflag": false
+      },
+      {
+        "autoname": false,
+        "id": 34,
+        "name": "Phase",
+        "vflag": false,
+        "section": "Timing"
+      },
+      {
+        "autoname": false,
+        "id": 45,
+        "name": "Sync",
+        "vflag": false
+      },
+      {
+        "autoname": false,
+        "id": 46,
+        "name": "Retrig",
+        "vflag": false
+      },
+      {
+        "autoname": false,
+        "id": 49,
+        "name": "Glide",
+        "vflag": false,
+        "section": "Portamento"
+      }
+    ],
+    [
+      {
+        "autoname": false,
+        "id": 27,
+        "name": "Wave",
+        "vflag": false,
+        "section": "LFO 2"
+      },
+      {
+        "autoname": false,
+        "id": 29,
+        "name": "Rate",
+        "vflag": false
+      },
+      {
+        "autoname": false,
+        "id": 31,
+        "name": "Amount",
+        "vflag": false
+      },
+      {
+        "autoname": false,
+        "id": 33,
+        "name": "Target",
+        "vflag": false
+      },
+      {
+        "autoname": false,
+        "id": 35,
+        "name": "Phase",
+        "vflag": false,
+        "section": "Timing"
+      },
+      {
+        "autoname": false,
+        "id": 47,
+        "name": "Sync",
+        "vflag": false
+      },
+      {
+        "autoname": false,
+        "id": 48,
+        "name": "Retrig",
+        "vflag": false
+      },
+      {
+        "autoname": false,
+        "id": 50,
+        "name": "GlideMode",
+        "vflag": false,
+        "section": "Portamento"
+      }
+    ],
+    [
+      {
+        "autoname": false,
+        "id": 41,
+        "name": "Attack",
+        "vflag": false,
+        "section": "Free AD"
+      },
+      {
+        "autoname": false,
+        "id": 42,
+        "name": "Decay",
+        "vflag": false
+      },
+      {
+        "autoname": false,
+        "id": 43,
+        "name": "Amount",
+        "vflag": false
+      },
+      {
+        "autoname": false,
+        "id": 44,
+        "name": "Target",
+        "vflag": false
+      },
+      {
+        "autoname": false,
+        "id": 71,
+        "name": "Target",
+        "vflag": false,
+        "section": "Mod Env"
+      },
+      {
+        "autoname": false,
+        "id": 72,
+        "name": "Speed",
+        "vflag": false
+      },
+      {
+        "autoname": false,
+        "id": 73,
+        "name": "Amount",
+        "vflag": false
+      },
+      {
+        "autoname": false,
+        "id": 74,
+        "name": "OneShot",
+        "vflag": false
+      }
+    ],
+    [
+      {
+        "autoname": false,
+        "id": 51,
+        "name": "Voices",
+        "vflag": false,
+        "section": "Voices"
+      },
+      {
+        "autoname": false,
+        "id": 52,
+        "name": "Vel.Vol",
+        "vflag": false
+      },
+      {
+        "autoname": false,
+        "id": 49,
+        "name": "Glide",
+        "vflag": false
+      },
+      {
+        "autoname": false,
+        "id": 50,
+        "name": "Mode",
+        "vflag": false
+      },
+      {
+        "autoname": false,
+        "id": 75,
+        "name": "FixTempo",
+        "vflag": false,
+        "section": "Mod Env"
+      },
+      {
+        "autoname": false,
+        "id": 76,
+        "name": "Reset",
+        "vflag": false
+      },
+      {
+        "autoname": false,
+        "id": 72,
+        "name": "Speed",
+        "vflag": false
+      },
+      {
+        "autoname": false,
+        "id": 73,
+        "name": "Amount",
+        "vflag": false
+      }
+    ],
+    [
+      {
+        "autoname": false,
+        "id": 78,
+        "name": "Wet",
+        "vflag": false,
+        "section": "Delay"
+      },
+      {
+        "autoname": false,
+        "id": 79,
+        "name": "Time",
+        "vflag": false
+      },
+      {
+        "autoname": false,
+        "id": 80,
+        "name": "Sync",
+        "vflag": false
+      },
+      {
+        "autoname": false,
+        "id": 85,
+        "name": "Feedback",
+        "vflag": false
+      },
+      {
+        "autoname": false,
+        "id": 81,
+        "name": "LeftX2",
+        "vflag": false,
+        "section": "Stereo EQ"
+      },
+      {
+        "autoname": false,
+        "id": 82,
+        "name": "RightX2",
+        "vflag": false
+      },
+      {
+        "autoname": false,
+        "id": 84,
+        "name": "LowShelf",
+        "vflag": false
+      },
+      {
+        "autoname": false,
+        "id": 83,
+        "name": "HiShelf",
+        "vflag": false
+      }
+    ],
+    [
+      {
+        "autoname": false,
+        "id": 60,
+        "name": "Wet",
+        "vflag": false,
+        "section": "Reverb"
+      },
+      {
+        "autoname": false,
+        "id": 61,
+        "name": "Decay",
+        "vflag": false
+      },
+      {
+        "autoname": false,
+        "id": 62,
+        "name": "PreDelay",
+        "vflag": false
+      },
+      {
+        "autoname": false,
+        "id": 63,
+        "name": "HighCut",
+        "vflag": false
+      },
+      {
+        "autoname": false,
+        "id": 64,
+        "name": "LowCut",
+        "vflag": false,
+        "section": "Low Cut"
+      },
+      {
+        "autoname": false,
+        "id": 58,
+        "name": "Chorus1",
+        "vflag": false,
+        "section": "Chorus"
+      },
+      {
+        "autoname": false,
+        "id": 59,
+        "name": "Chorus2",
+        "vflag": false
+      },
+      {
+        "autoname": false,
+        "id": 1,
+        "name": "Volume",
+        "vflag": false,
+        "section": "Output"
+      }
+    ]
+  ]
+}
