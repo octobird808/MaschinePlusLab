@@ -14,7 +14,26 @@ The tested server accepted JSON-RPC 2.0 over Streamable HTTP at `http://<device>
 | get_parameters | Can compare raw values with display strings and page assignments. |
 | get_modulation | Describes pattern steps and ramps. Cross-group live sources remain an open question. |
 
-## Proposed experiment — not yet performed
+## Measured recording and focus behavior
+
+On Maschine 3.7.3, a continuous USB MIDI sequence on channel 1 drove OB-Xd on A1 pad 1. B1 pad 1 held a kick and started in focus. No pads were struck. Each take used a fresh A1 pattern or let Maschine create one. Count-in and Replace were off. We compared focus and note events using MCP.
+
+| Condition | New A1 notes | Focus |
+|---|---:|---|
+| Stopped or PLAY alone | 0 | B1 |
+| REC ready with transport stopped | 0 | B1 |
+| PLAY + REC, no initial A1 pattern | 4 | B1 → A1 |
+| PLAY + REC, empty A1 pattern | 4 | B1 → A1 |
+| PLAY + REC, Thru off | 4 | B1 → A1 |
+| Thru on, B1 reselected after two notes | 6 total | B1 → A1 → B1 → A1 |
+
+B1 remained empty. An existing pattern and Thru off both failed to prevent the behavior. The observations do not establish which happened first inside the engine.
+
+## Lua observations
+
+On this build, App:getMaschineProcessing() returned userdata. Its visible metatable had no __index. None of 358 candidate field checks yielded a callable method on that object. The probe did not distinguish every missing field from a caught lookup error. The result leaves other bindings and internal engine capabilities open.
+
+## Proposed independent arm experiment
 
 Only after approval, use a separate empty test project. Give A and B distinct timbres and the same explicit MIDI input and channel. Keep focus, monitoring and routing fixed. Establish that both play live and both record in a baseline take. If the baseline fails, investigate focus and routing before testing an arm control.
 
@@ -29,4 +48,4 @@ If a candidate control is found, play four identical notes and one CC in each fr
 
 Repeat with the other sound focused. A muted instrument, deleted events or a changed MIDI input does not establish independent record arm. Document any difference between live monitoring and playback.
 
-Further questions include whether MIDI plug-ins can target internal instruments in real time, and whether a shared modulation source can drive multiple groups with usable timing.
+[MidiPatch](MIDIPATCH.md) reached internal instruments in real time via ALSA. Repeat the matrix on the four dedicated inputs. Cross-group modulation timing remains an independent research question.

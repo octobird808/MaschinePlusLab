@@ -8,6 +8,14 @@ Auf einer Maschine+ mit NativeOS-MAS 2.4.0 und Maschine 3.7.3 lief TAL-NoiseMake
 - Zwei Grafikpfade waren beim Erfolg vorhanden. Welcher allein genügt, ist offen.
 - Für [MIDI Record-Arm pro Sound](MIDI.md) gibt es einen Testplan. Der untersuchte MCP-Katalog bot keinen direkten Schalter.
 
+## MidiPatch 0.4.1
+
+Mit der direkten DIN-Route konnte der Musiker in einer anderen Group aufnehmen, während der externe Synthesizer weiterspielte. Die externe Sequenz wurde dabei weder aufgezeichnet noch wechselte der Fokus. Beim internen Weg über USB In blieben beide Probleme bestehen.
+
+Vier virtuelle Eingänge **Internal 1 bis 4** stehen allen Instanzen gemeinsam zur Verfügung. Beim Laden erzeugt ein separater Hilfsprozess die Ports. Ein Neustart war dafür im letzten Test nicht erforderlich. Fehlt ein Eingang am Pad, zuerst unter SETTINGS → MIDI → Input prüfen, ob er aktiviert ist.
+
+MIDI IN zeigt passende Kanaldaten auch bei ausgeschalteter Route an. MIDI OUT bestätigt die Übergabe an ALSA. Version 0.4.1 behebt die dunklen LEDs bei manuell eingestellten Reglern. Die [MidiPatch-Fallstudie](MIDIPATCH.md) enthält den Testaufbau und die Messwerte. Die [REC-Messreihe](MIDI.md) zeigt, warum wir die selektive Aufnahme für interne Klänge weiter untersuchen.
+
 ## Einstieg für KI-Assistenten
 
 > Lies README.md und AGENTS.md in diesem Repository. Prüfe, welche Beobachtungen zu meinen Versionen passen. Trenne Messungen und Vermutungen. Schlage zuerst eine rein lesende Prüfung vor und erläutere, woran ich Erfolg erkenne. Ändere nichts am Gerät oder Projekt.

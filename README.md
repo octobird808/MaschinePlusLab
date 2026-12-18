@@ -4,12 +4,15 @@ Independent field notes for musicians and AI assistants working with Native Inst
 
 **First milestone** — TAL-NoiseMaker appeared in **User → Instruments → NoiseMaker** with artwork and playable presets. The hardware displayed waveform names, modulation destinations and switch states. The most useful diagnostic was to check scanning, loading, preset recall and artwork separately.
 
+**MidiPatch 0.4.1** routes external MIDI and exposes four shared virtual inputs on standalone Maschine+. The external DIN path kept the drum group in focus during recording. Selective recording for internal sounds remains open. [Read the routing results](MIDIPATCH.md).
+
 | What are you trying to do? | Start here |
 |---|---|
 | Diagnose a silent or missing Linux instrument | [NoiseMaker case study](NOISEMAKER.md) |
 | Design eight-knob pages with section headings | [Our NKS mapping](mapping.json) |
 | Compare discrete parameter names and choices | [Display lookup table](labels.json) |
 | Investigate MIDI recording independently of monitoring | [MCP observations and test matrix](MIDI.md) |
+| Diagnose missing MIDI ports or dark activity LEDs | [MidiPatch field notes](MIDIPATCH.md) |
 | Give an AI assistant context | [Agent instructions](AGENTS.md) |
 
 ## Ask an assistant
