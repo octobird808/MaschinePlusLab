@@ -1,6 +1,6 @@
 # MidiPatch on standalone Maschine+
 
-**Field notes through 0.4.1** · NativeOS-MAS 2.4.0, Maschine 3.7.3 (R0), Linux x86_64. This page documents a prototype. The repository does not distribute the plug-in, helper, controller overlay or an installer.
+**VST3 0.5.1 · Controller panel 0.5.3** · NativeOS-MAS 2.4.0, Maschine 3.7.3 (R0), Linux x86_64. This page documents a prototype. The repository does not distribute the plug-in, helper, controller overlay or an installer.
 
 ## Which route fits the session?
 
@@ -22,7 +22,53 @@ For a separate test project, start with Route off. Set the source to DIN.1, inpu
 - **Internal 1–4** provide four independent 16-channel sources shared across instances. Use distinct port/channel pairs when note lifetimes must remain independent.
 - **Route** starts off after a normal state restore. Check old Target automation after changing versions or connected devices. A normalized value can select a different item when a list changes.
 
-## Evidence by version
+## Lua and dynamic port selection
+
+In **PLUG-IN → PANEL**, turn encoder 1 for Source and encoder 5 for Target. The graphical panel steps through enabled ports. The native VST3 parameter list and MCP `get_parameters` retain the underlying slots. A port appearing in those lists does not establish that it is enabled.
+
+| Panel selection | Switch under SETTINGS → MIDI |
+|---|---|
+| Source | Corresponding input |
+| Physical target, including DIN.1 and USB.1 | Corresponding output |
+| USB In target | USB MAS+ input |
+| Internal 1–4 target | Corresponding Internal input |
+
+**Stop the sequencer and switch Route off before changing ports.** None clears the selection. Off indicates a retained assignment whose port is disabled. MidiPatch blocks that path and keeps the assignment. Re-enabling the port can resume transmission if Route is on. Closing a route can send pending note-offs and controller resets. A valid source can still light MIDI IN while the target is disabled.
+
+### 0.5.0 · Reading the global switches
+
+The controller resources `SettingsTabMidi.lua` and `NSAHelper.lua` on Maschine 3.7.3 provided the reference for these calls. The following read-only example uses the zero-based NSA index directly. The helper uses one-based positions.
+
+```lua
+local nsa = App:getNSA()
+for _, input in ipairs({true, false}) do
+    for i = 0, nsa:getMidiDevicesCount(input) - 1 do
+        local name = nsa:getMidiDeviceString(i, input)
+        local enabled = nsa:getMidiDeviceState(i, input)
+        print(input and "input" or "output", i, name, enabled)
+    end
+end
+```
+
+The prototype polls every 12 ticks of `MaschineControllerMH1071:onControllerTimer` (about 240 ms on the test unit). Lua matches the VST3 port catalog by direction and full name, removing the native trailing ` (Output)` label for outputs. Missing or ambiguous matches stay blocked. When the result changes, Lua updates a 272-byte block in a per-process memory-mapped file for the ALSA worker. Neither component changes Maschine's switches. The route runs locally without MCP or a network connection.
+
+**Device check.** Disabling only USB MAS+ input removed the USB source and USB In target from the panel while USB.1 remained available as an output. Disabling the output removed USB.1 too. Re-enabling the switches worked without a reload. For an independent check, compare `name` and `enabled` in both `midi_inputs` and `midi_outputs` from MCP `get_system_settings`. The tested `set_system_settings` schema exposed no individual port switches.
+
+**Scope.** The catalog is built when the module loads. It supports up to 128 external ports per direction by design. We did not test that limit. After a hardware change, unload all instances and reload the module if the catalog is stale. Check automation before enabling Route. Saved external assignments use full ALSA client and port names because numeric addresses can change.
+
+### 0.5.1 · Shorter mio4 labels
+
+We checked 16 names per direction with a Linux VST host and MCP. For names beginning with `mio4 `, the display drops that prefix and the number appended by MidiPatch. Digits belonging to the original name survive, including GR-1, EC4 and USB 2. Native settings and saved identities keep their original names.
+
+### Panel 0.5.3 · Keeping the pointer and label together
+
+An early direct parameter write coincided with an application crash. The cause remains unconfirmed. The revised panel uses `NI.DATA.ParameterAccess.addParameterWheelDelta`. Panel 0.5.2 briefly held the last label during a transition, but Off could still appear. Encoder traces showed that turns smaller than a displayed step could move the native value. The measured fine increment was 0.005 on this unit.
+
+Panel 0.5.3 tracks a cursor in the enabled list, accumulates movement and resets the accumulated delta on reversal. The timer checks the actual parameter value and continues toward the intended slot between turns. The panel updates the confirmed name and pointer together, using the enabled position for the 64-frame dial. Only the first position represents None. This change required no further VST3 update.
+
+**Hardware check with Route off.** On the mio4, three disabled slots separated EC4 and Octopad. The player confirmed clean travel in both directions on Source and Target with no intermediate Off or None. Source stopped at MiniMidi, the last enabled input in this setup. This exercise checked selection and display only. Recording and focus on the four dedicated inputs remain open questions.
+
+## Earlier routing and LED tests
 
 ### 0.1.1 · External routing
 

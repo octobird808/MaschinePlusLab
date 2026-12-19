@@ -8,7 +8,22 @@ Auf einer Maschine+ mit NativeOS-MAS 2.4.0 und Maschine 3.7.3 lief TAL-NoiseMake
 - Zwei Grafikpfade waren beim Erfolg vorhanden. Welcher allein genügt, ist offen.
 - Für [MIDI Record-Arm pro Sound](MIDI.md) gibt es einen Testplan. Der untersuchte MCP-Katalog bot keinen direkten Schalter.
 
-## MidiPatch 0.4.1
+## MidiPatch · VST3 0.5.1 und Panel 0.5.3
+
+Im grafischen **PLUG-IN → PANEL** überspringen Source (Regler 1) und Target (Regler 5) deaktivierte Ports. Lua liest die Schalter unter SETTINGS → MIDI etwa alle 240 ms aus. Das funktioniert ohne Netzwerk und ohne MCP. In der normalen Parameterliste können weiterhin alle Plätze erscheinen.
+
+| Auswahl im Panel | Zuständiger Schalter |
+|---|---|
+| Source | Zugehöriger Eingang |
+| Target für ein externes Gerät | Zugehöriger Ausgang |
+| Target USB In | Eingang USB MAS+ |
+| Target Internal 1 bis 4 | Gleichnamiger Eingang |
+
+**Vor Änderungen Route ausschalten.** None steht am Listenanfang für eine leere Auswahl. Off bedeutet, dass der zugewiesene Port deaktiviert ist. Die Zuordnung bleibt erhalten. Bei eingeschalteter Route kann die Übertragung nach der Freigabe wieder anlaufen.
+
+Am **iConnectivity mio4** wechseln beide Regler direkt zwischen EC4 und Octopad. Drei deaktivierte Anschlüsse dazwischen entfallen. Name und Zeiger bewegen sich gemeinsam. MiniMidi war im Test der letzte aktive Eingang. Das Plug-in kürzt die Anzeige um das Präfix „mio4 “ und die selbst ergänzte Nummer. Ziffern in GR-1 und USB 2 bleiben erhalten.
+
+### Routing und Aufnahme
 
 Mit der direkten DIN-Route konnte der Musiker in einer anderen Group aufnehmen, während der externe Synthesizer weiterspielte. Die externe Sequenz wurde dabei weder aufgezeichnet noch wechselte der Fokus. Beim internen Weg über USB In blieben beide Probleme bestehen.
 

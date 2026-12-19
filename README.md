@@ -4,7 +4,7 @@ Independent field notes for musicians and AI assistants working with Native Inst
 
 **First milestone** — TAL-NoiseMaker appeared in **User → Instruments → NoiseMaker** with artwork and playable presets. The hardware displayed waveform names, modulation destinations and switch states. The most useful diagnostic was to check scanning, loading, preset recall and artwork separately.
 
-**MidiPatch 0.4.1** routes external MIDI and exposes four shared virtual inputs on standalone Maschine+. The external DIN path kept the drum group in focus during recording. Selective recording for internal sounds remains open. [Read the routing results](MIDIPATCH.md).
+**MidiPatch VST3 0.5.1 + panel 0.5.3** routes external MIDI and provides four shared virtual inputs. The [Lua integration](MIDIPATCH.md#lua-and-dynamic-port-selection) keeps the graphical Source and Target controls in sync with SETTINGS → MIDI. We verified the encoder behavior with an iConnectivity mio4. The external DIN path kept the drum group in focus during recording. Selective recording for internal sounds remains open. [Read the routing results](MIDIPATCH.md).
 
 | What are you trying to do? | Start here |
 |---|---|
