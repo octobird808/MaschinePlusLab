@@ -2,6 +2,20 @@
 
 Independent field notes for musicians and AI assistants working with Native Instruments Maschine+ in standalone mode. [Deutsch](DE.md)
 
+## PILL-X-STRETCH 0.4.0 Beta · OctobirdFX
+
+**OctobirdFX ported [PaulXStretch](https://sonosaurus.com/paulxstretch/) to standalone Maschine+.** Nasca Octavian Paul created PaulStretch, Xenakios developed PaulXStretch and Jesse Chappell of [Sonosaurus](https://github.com/essej/paulxstretch) continued its development.
+
+Record a stereo phrase, select a region in the waveform and stretch a few seconds into a slowly evolving texture. Stop recording before saving to keep the take with your project.
+
+[**Download the Maschine+ beta (ZIP)**](https://github.com/octobird808/MaschinePlusLab/releases/download/pill-x-stretch-v0.4.0-beta/PILL-X-STRETCH-0.4.0-beta-MaschinePlus.zip) · [Installation and limitations](PILL-X-STRETCH.md)
+
+![SPAN panel showing the waveform and playhead](https://github.com/octobird808/MaschinePlusLab/releases/download/pill-x-stretch-v0.4.0-beta/waveform.png)
+
+*Rendered preview with example values. The optional nine-page panel requires a compatible CreativeCave 3.7.3 setup.*
+
+## Lab milestones
+
 **First milestone** — TAL-NoiseMaker appeared in **User → Instruments → NoiseMaker** with artwork and playable presets. The hardware displayed waveform names, modulation destinations and switch states. The most useful diagnostic was to check scanning, loading, preset recall and artwork separately.
 
 **MidiPatch VST3 0.5.1 + panel 0.5.3** routes external MIDI and provides four shared virtual inputs. The [Lua integration](MIDIPATCH.md#lua-and-dynamic-port-selection) keeps the graphical Source and Target controls in sync with SETTINGS → MIDI. We verified the encoder behavior with an iConnectivity mio4. The external DIN path kept the drum group in focus during recording. Selective recording for internal sounds remains open. [Read the routing results](MIDIPATCH.md).
@@ -25,7 +39,7 @@ Paste the repository URL followed by this prompt into an assistant with reposito
 
 One Maschine+ running NativeOS-MAS 2.4.0, Maschine 3.7.3 (R0), Linux x86_64, Advanced Features enabled. NoiseMaker tests used TAL-NoiseMaker 5.0.6 Linux VST3. Results apply to that combination. A desktop installation or another build may behave differently.
 
-This is a research notebook. It contains no installer, patched binaries, commercial content, preset files or device dumps. Obtain the instrument and presets from their publishers. Keep an untouched copy of every original. This project is independent of Native Instruments, TAL and Ocean Swift.
+The PILL-X-STRETCH beta is available under Releases. Obtain third-party instruments and presets from their publishers. Keep an untouched copy of every original. This project is independent of Native Instruments, TAL and Ocean Swift.
 
 ## Contributing observations
 

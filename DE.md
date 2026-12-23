@@ -1,5 +1,19 @@
 # Maschine+ Lab auf Deutsch
 
+## PILL-X-STRETCH 0.4.0 Beta · OctobirdFX
+
+**PILL-X-STRETCH ist eine Portierung von [PaulXStretch](https://sonosaurus.com/paulxstretch/) für Maschine+ Standalone durch OctobirdFX.** Nasca Octavian Paul entwickelte das ursprüngliche PaulStretch. Xenakios schuf darauf aufbauend PaulXStretch, das Jesse Chappell von [Sonosaurus](https://github.com/essej/paulxstretch) weiterentwickelt hat.
+
+Nimm direkt auf der Maschine+ in Stereo auf, wähle in der Wellenform einen Ausschnitt und dehne wenige Sekunden zu einer langen Klangfläche. Beende die Aufnahme vor dem Speichern, damit der Take im Projekt erhalten bleibt.
+
+[**Beta für Maschine+ herunterladen (ZIP)**](https://github.com/octobird808/MaschinePlusLab/releases/download/pill-x-stretch-v0.4.0-beta/PILL-X-STRETCH-0.4.0-beta-MaschinePlus.zip) · [Installation und Hinweise auf Englisch](PILL-X-STRETCH.md)
+
+![SPAN-Panel mit Wellenform und Wiedergabeposition](https://github.com/octobird808/MaschinePlusLab/releases/download/pill-x-stretch-v0.4.0-beta/waveform.png)
+
+*Gerenderte Vorschau mit Beispielwerten. Das optionale Panel mit neun Seiten setzt eine kompatible CreativeCave-Installation für Maschine 3.7.3 voraus.*
+
+## TAL-NoiseMaker
+
 Auf einer Maschine+ mit NativeOS-MAS 2.4.0 und Maschine 3.7.3 lief TAL-NoiseMaker 5.0.6 als Linux-VST3. Unter **User → Instruments → NoiseMaker** erschienen Presets mit Grafik. Die [Fallstudie](NOISEMAKER.md) beschreibt die einzelnen Prüfungen vom Scan bis zur Anzeige.
 
 - Ein erfolgreicher Scan garantierte noch keinen Ton. Entscheidend war, ob Maschine das Modul tatsächlich laden konnte.
@@ -35,4 +49,4 @@ MIDI IN zeigt passende Kanaldaten auch bei ausgeschalteter Route an. MIDI OUT be
 
 > Lies README.md und AGENTS.md in diesem Repository. Prüfe, welche Beobachtungen zu meinen Versionen passen. Trenne Messungen und Vermutungen. Schlage zuerst eine rein lesende Prüfung vor und erläutere, woran ich Erfolg erkenne. Ändere nichts am Gerät oder Projekt.
 
-Das Repository enthält Dokumentation und eigene Referenzdaten. Plug-in, Presets und Grafiken sind separat bei den jeweiligen Anbietern zu beziehen.
+Das Repository enthält Dokumentation und eigene Referenzdaten. Die PILL-X-STRETCH-Beta findest du unter Releases. TAL-NoiseMaker, Presets und zugehörige Grafiken erhältst du bei den jeweiligen Anbietern.
