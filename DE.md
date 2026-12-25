@@ -1,16 +1,18 @@
 # Maschine+ Lab auf Deutsch
 
-## PILL-X-STRETCH 0.4.0 Beta · OctobirdFX
+## PILL-X-STRETCH 1.0.0 · OctobirdFX
 
 **PILL-X-STRETCH ist eine Portierung von [PaulXStretch](https://sonosaurus.com/paulxstretch/) für Maschine+ Standalone durch OctobirdFX.** Nasca Octavian Paul entwickelte das ursprüngliche PaulStretch. Xenakios schuf darauf aufbauend PaulXStretch, das Jesse Chappell von [Sonosaurus](https://github.com/essej/paulxstretch) weiterentwickelt hat.
 
 Nimm direkt auf der Maschine+ in Stereo auf, wähle in der Wellenform einen Ausschnitt und dehne wenige Sekunden zu einer langen Klangfläche. Beende die Aufnahme vor dem Speichern, damit der Take im Projekt erhalten bleibt.
 
-[**Beta für Maschine+ herunterladen (ZIP)**](https://github.com/octobird808/MaschinePlusLab/releases/download/pill-x-stretch-v0.4.0-beta/PILL-X-STRETCH-0.4.0-beta-MaschinePlus.zip) · [Installation und Hinweise auf Englisch](PILL-X-STRETCH.md)
+[**Version 1.0.0 für Maschine+ herunterladen (ZIP)**](https://github.com/octobird808/MaschinePlusLab/releases/download/pill-x-stretch-v1.0.0/PILL-X-STRETCH-1.0.0-MaschinePlus.zip) · [Installation und Beta-Upgrade](PILL-X-STRETCH-DE.md)
 
-![SPAN-Panel mit Wellenform und Wiedergabeposition](https://github.com/octobird808/MaschinePlusLab/releases/download/pill-x-stretch-v0.4.0-beta/waveform.png)
+Das Preset **Default** erscheint unter **User → Effects → PILL-X-STRETCH**. Du findest es mit **Pitch → Granular** und **Spectral → Stretch**. Das ZIP enthält die SPLIT-Grafiken, den Generator für das achtseitige SPAN-Panel und den Quellcode.
 
-*Gerenderte Vorschau mit Beispielwerten. Das optionale Panel mit neun Seiten setzt eine kompatible CreativeCave-Installation für Maschine 3.7.3 voraus.*
+![SPLIT-Logo, Wellenform und Effects-Browser-Grafik](https://github.com/octobird808/MaschinePlusLab/releases/download/pill-x-stretch-v1.0.0/SPLIT.png)
+
+*Gerenderte Vorschau. Das Panel setzt eine kompatible CreativeCave-Installation für 3.7.3 voraus. Für das Browserbild ist separater Zugriff auf das interne Benutzerprofil erforderlich.*
 
 ## TAL-NoiseMaker
 
@@ -49,4 +51,4 @@ MIDI IN zeigt passende Kanaldaten auch bei ausgeschalteter Route an. MIDI OUT be
 
 > Lies README.md und AGENTS.md in diesem Repository. Prüfe, welche Beobachtungen zu meinen Versionen passen. Trenne Messungen und Vermutungen. Schlage zuerst eine rein lesende Prüfung vor und erläutere, woran ich Erfolg erkenne. Ändere nichts am Gerät oder Projekt.
 
-Das Repository enthält Dokumentation und eigene Referenzdaten. Die PILL-X-STRETCH-Beta findest du unter Releases. TAL-NoiseMaker, Presets und zugehörige Grafiken erhältst du bei den jeweiligen Anbietern.
+Das Repository enthält Dokumentation und eigene Referenzdaten. Die Version 1.0.0 von PILL-X-STRETCH findest du unter Releases. TAL-NoiseMaker, Presets und zugehörige Grafiken erhältst du bei den jeweiligen Anbietern.
