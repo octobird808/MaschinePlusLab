@@ -2,6 +2,12 @@
 
 Independent field notes for musicians and AI assistants working with Native Instruments Maschine+ in standalone mode. [Deutsch](DE.md)
 
+## LVX Control 1.0.0 · OctobirdFX
+
+Control the Meris LVX from standalone Maschine+ as an instrument or a stereo effect. Follow preset changes on the pedal, edit the modulation sequencer and set up six expression lanes from the hardware panel.
+
+[**Download LVX Control 1.0.0 (ZIP)**](https://github.com/octobird808/MaschinePlusLab/releases/download/lvx-control-v1.0.0/LVX-Control-1.0.0-MaschinePlus.zip) · [Installation](LVX-Control.md) · [LVX SysEx reference](LVX-SYSEX.md) · [Parameter tables](LVX-PARAMETERS.md) · [CSV](LVX-PARAMETERS.csv)
+
 ## PILL-X-STRETCH 1.0.0 · OctobirdFX
 
 **OctobirdFX ported [PaulXStretch](https://sonosaurus.com/paulxstretch/) to standalone Maschine+.** Nasca Octavian Paul created PaulStretch, Xenakios developed PaulXStretch and Jesse Chappell of [Sonosaurus](https://github.com/essej/paulxstretch) continued its development.

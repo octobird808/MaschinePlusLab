@@ -1,0 +1,217 @@
+target_id,label,selector_offset,selector_count,selector_index
+0,None,,,
+41,Time,40,6,0
+85,Left Div,40,6,0
+87,Right Div,40,6,0
+42,Half Speed,40,6,0
+43,Feedback,40,6,0
+44,Crossfeed,40,6,0
+91,Mod,40,6,0
+92,Damping,40,6,0
+41,Time,40,6,1
+85,Left Div,40,6,1
+87,Right Div,40,6,1
+42,Half Speed,40,6,1
+43,Feedback,40,6,1
+44,Crossfeed,40,6,1
+91,Mod,40,6,1
+92,Damping,40,6,1
+45,Tap 1,40,6,1
+61,Level 1,40,6,1
+69,Pan 1,40,6,1
+46,Tap 2,40,6,1
+62,Level 2,40,6,1
+70,Pan 2,40,6,1
+47,Tap 3,40,6,1
+63,Level 3,40,6,1
+71,Pan 3,40,6,1
+48,Tap 4,40,6,1
+64,Level 4,40,6,1
+72,Pan 4,40,6,1
+49,Tap 5,40,6,1
+65,Level 5,40,6,1
+73,Pan 5,40,6,1
+50,Tap 6,40,6,1
+66,Level 6,40,6,1
+74,Pan 6,40,6,1
+51,Tap 7,40,6,1
+67,Level 7,40,6,1
+75,Pan 7,40,6,1
+52,Tap 8,40,6,1
+68,Level 8,40,6,1
+76,Pan 8,40,6,1
+41,Time,40,6,2
+85,Left Div,40,6,2
+87,Right Div,40,6,2
+42,Half Speed,40,6,2
+43,Feedback,40,6,2
+44,Crossfeed,40,6,2
+91,Mod,40,6,2
+92,Damping,40,6,2
+45,Tap 1,40,6,2
+53,Filter 1,40,6,2
+77,Q 1,40,6,2
+61,Level 1,40,6,2
+69,Pan 1,40,6,2
+46,Tap 2,40,6,2
+54,Filter 2,40,6,2
+78,Q 2,40,6,2
+62,Level 2,40,6,2
+70,Pan 2,40,6,2
+47,Tap 3,40,6,2
+55,Filter 3,40,6,2
+79,Q 3,40,6,2
+63,Level 3,40,6,2
+71,Pan 3,40,6,2
+48,Tap 4,40,6,2
+56,Filter 4,40,6,2
+80,Q 4,40,6,2
+64,Level 4,40,6,2
+72,Pan 4,40,6,2
+49,Tap 5,40,6,2
+57,Filter 5,40,6,2
+81,Q 5,40,6,2
+65,Level 5,40,6,2
+73,Pan 5,40,6,2
+50,Tap 6,40,6,2
+58,Filter 6,40,6,2
+82,Q 6,40,6,2
+66,Level 6,40,6,2
+74,Pan 6,40,6,2
+51,Tap 7,40,6,2
+59,Filter 7,40,6,2
+83,Q 7,40,6,2
+67,Level 7,40,6,2
+75,Pan 7,40,6,2
+52,Tap 8,40,6,2
+60,Filter 8,40,6,2
+84,Q 8,40,6,2
+68,Level 8,40,6,2
+76,Pan 8,40,6,2
+41,Time,40,6,3
+85,Left Div,40,6,3
+87,Right Div,40,6,3
+42,Half Speed,40,6,3
+43,Feedback,40,6,3
+44,Crossfeed,40,6,3
+91,Mod,40,6,3
+92,Damping,40,6,3
+46,Dimension,40,6,3
+48,Left Mod,40,6,3
+49,Right Mod,40,6,3
+45,Multiply,40,6,3
+47,Level,40,6,3
+41,Time,40,6,4
+85,Left Div,40,6,4
+87,Right Div,40,6,4
+42,Half Speed,40,6,4
+43,Feedback,40,6,4
+44,Crossfeed,40,6,4
+91,Mod,40,6,4
+92,Damping,40,6,4
+41,Time,40,6,5
+85,L Div 1,40,6,5
+47,L Div 2,40,6,5
+42,Half Speed,40,6,5
+87,R Div 1,40,6,5
+48,R Div 2,40,6,5
+43,Fdbk 1,40,6,5
+45,Fdbk 2,40,6,5
+44,Crossfeed,40,6,5
+91,Mod,40,6,5
+92,Damping,40,6,5
+46,Mid Mix,40,6,5
+2,Dyn Thresh,0,5,1
+3,Dyn Ratio,0,5,1
+4,Dyn Gain,0,5,1
+5,Dyn Attack,0,5,1
+6,Dyn Release,0,5,1
+7,Dyn Mix,0,5,1
+2,Dyn Attack,0,5,2
+3,Dyn Gain,0,5,2
+2,Dyn Density,0,5,3
+3,Dyn Lpf,0,5,3
+2,Dyn Thresh,0,5,4
+4,Dyn Gain,0,5,4
+6,Dyn Release,0,5,4
+18,Pre Level,16,7,1
+19,Pre Balance,16,7,1
+18,Pre Gain,16,7,2
+22,Pre Level,16,7,2
+18,Pre Gain,16,7,3
+22,Pre Level,16,7,3
+18,Pre Gain,16,7,4
+22,Pre Level,16,7,4
+18,Pre Gain,16,7,5
+19,Pre Bass,16,7,5
+20,Pre Mid,16,7,5
+21,Pre Treble,16,7,5
+22,Pre Level,16,7,5
+18,Pre Decimation,16,7,6
+19,Pre Bit Depth,16,7,6
+20,Pre Level,16,7,6
+26,Flt Freq,24,5,1
+27,Flt Res,24,5,1
+29,Flt Spread,24,5,1
+26,Flt Freq,24,5,2
+27,Flt Res,24,5,2
+29,Flt Spread,24,5,2
+26,Flt Depth,24,5,3
+27,Flt Res,24,5,3
+28,Flt Level,24,5,3
+29,Flt Spread,24,5,3
+26,Flt Freq,24,5,4
+27,Flt Res,24,5,4
+29,Flt Gain,24,5,4
+10,Pit Pitch,8,6,1
+12,Pit Mix,8,6,1
+10,Pit Pitch L,8,6,2
+11,Pit Pitch R,8,6,2
+13,Pit Key,8,6,2
+14,Pit Scale,8,6,2
+15,Pit Glide,8,6,2
+12,Pit Mix,8,6,2
+10,Pit Pitch L,8,6,3
+11,Pit Pitch R,8,6,3
+12,Pit Mix,8,6,3
+10,Pit Pitch L,8,6,4
+11,Pit Pitch R,8,6,4
+15,Pit Glide,8,6,4
+12,Pit Mix,8,6,4
+10,Pit Pitch L,8,6,5
+11,Pit Pitch R,8,6,5
+12,Pit Mix,8,6,5
+34,Mod Speed,32,8,1
+35,Mod Depth,32,8,1
+38,Mod Mix,32,8,1
+34,Mod Speed,32,8,2
+35,Mod Depth,32,8,2
+37,Mod Feedback,32,8,2
+38,Mod Mix,32,8,2
+34,Mod Atk Speed,32,8,3
+35,Mod Depth,32,8,3
+37,Mod Feedback,32,8,3
+39,Mod Direction,32,8,3
+38,Mod Mix,32,8,3
+34,Mod Slip,32,8,4
+35,Mod Crinkle,32,8,4
+36,Mod Static,32,8,4
+37,Mod Highs,32,8,4
+39,Mod Lows,32,8,4
+38,Mod Mix,32,8,4
+34,Mod Speed,32,8,5
+35,Mod Feedback,32,8,5
+37,Mod Direction,32,8,5
+34,Mod Size,32,8,6
+35,Mod Repeats,32,8,6
+36,Mod Spread,32,8,6
+37,Mod Direction,32,8,6
+34,Mod Freq,32,8,7
+38,Mod Mix,32,8,7
+98,Mix,,,
+99,Dry Trim,,,
+100,Wet Trim,,,
+107,Loop Level,,,
+108,Loop Feedback,,,
+111,Loop Quantize,,,
+116,Seq Mode,,,

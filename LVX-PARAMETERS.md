@@ -1,0 +1,610 @@
+# Meris LVX parameter tables
+
+[Protocol, formulas and evidence](LVX-SYSEX.md) · [CSV](LVX-PARAMETERS.csv)
+
+Derived from prEDITOR 4.0.29 field definitions. Offsets and frame indices are decimal and zero-based. Repeated positions depend on the active algorithm. CC denotes a related live control, without implying identical encoding. Time uses eight bytes. The other entries each use one. End labels override the numeric scale.
+
+[Preamp](#preamp) · [Delay](#delay) · [Filter](#filter) · [Pitch](#pitch) · [Dynamics](#dynamics) · [Modulation](#modulation) · [Mix](#mix) · [Looper](#looper) · [Modifiers](#modifiers) · [Exp](#exp)
+
+## Preamp
+
+
+### OFF
+
+|Offset|Frame|CC|Parameter|Encoding and values|
+|---:|---:|---:|---|---|
+|16|25|5|TYPE|Enum · OFF, VOLUME PEDAL, TUBE, TRANSISTOR, OP-AMP, DRIVE, BIT CRUSHER|
+
+### VOLUME PEDAL
+
+|Offset|Frame|CC|Parameter|Encoding and values|
+|---:|---:|---:|---|---|
+|16|25|5|TYPE|Enum · OFF, VOLUME PEDAL, TUBE, TRANSISTOR, OP-AMP, DRIVE, BIT CRUSHER|
+|17|26|6|LOCATION|Enum · PRE+DRY, PRE, FEEDBACK LOOP, POST|
+|18|27|7|LEVEL|Mid · 0 to 100 %|
+|19|28|8|BALANCE|Mid · -100 to 100 %|
+
+### TUBE
+
+|Offset|Frame|CC|Parameter|Encoding and values|
+|---:|---:|---:|---|---|
+|16|25|5|TYPE|Enum · OFF, VOLUME PEDAL, TUBE, TRANSISTOR, OP-AMP, DRIVE, BIT CRUSHER|
+|17|26|6|LOCATION|Enum · PRE+DRY, PRE, FEEDBACK LOOP, POST|
+|18|27|7|GAIN|Mid · 0 to 100 %|
+|22|31|11|LEVEL|Mid · 0 to 100 %|
+
+### TRANSISTOR
+
+|Offset|Frame|CC|Parameter|Encoding and values|
+|---:|---:|---:|---|---|
+|16|25|5|TYPE|Enum · OFF, VOLUME PEDAL, TUBE, TRANSISTOR, OP-AMP, DRIVE, BIT CRUSHER|
+|17|26|6|LOCATION|Enum · PRE+DRY, PRE, FEEDBACK LOOP, POST|
+|18|27|7|GAIN|Mid · 0 to 100 %|
+|22|31|11|LEVEL|Mid · 0 to 100 %|
+
+### OP-AMP
+
+|Offset|Frame|CC|Parameter|Encoding and values|
+|---:|---:|---:|---|---|
+|16|25|5|TYPE|Enum · OFF, VOLUME PEDAL, TUBE, TRANSISTOR, OP-AMP, DRIVE, BIT CRUSHER|
+|17|26|6|LOCATION|Enum · PRE+DRY, PRE, FEEDBACK LOOP, POST|
+|18|27|7|GAIN|Mid · 0 to 100 %|
+|22|31|11|LEVEL|Mid · 0 to 100 %|
+
+### DRIVE
+
+|Offset|Frame|CC|Parameter|Encoding and values|
+|---:|---:|---:|---|---|
+|16|25|5|TYPE|Enum · OFF, VOLUME PEDAL, TUBE, TRANSISTOR, OP-AMP, DRIVE, BIT CRUSHER|
+|17|26|6|LOCATION|Enum · PRE+DRY, PRE, FEEDBACK LOOP, POST|
+|18|27|7|GAIN|Mid · 0 to 100 %|
+|19|28|8|BASS|Mid · 0 to 100 %|
+|20|29|9|MID|Mid · 0 to 100 %|
+|21|30|10|TREBLE|Mid · 0 to 100 %|
+|22|31|11|LEVEL|Mid · 0 to 100 %|
+
+### BIT CRUSHER
+
+|Offset|Frame|CC|Parameter|Encoding and values|
+|---:|---:|---:|---|---|
+|16|25|5|TYPE|Enum · OFF, VOLUME PEDAL, TUBE, TRANSISTOR, OP-AMP, DRIVE, BIT CRUSHER|
+|17|26|6|LOCATION|Enum · PRE+DRY, PRE, FEEDBACK LOOP, POST|
+|18|27|7|DECIMATION|Linear · 20 to 48000 Hz|
+|19|28|8|BIT DEPTH|Linear · 1 to 32 bit|
+|20|29|9|LEVEL|Mid · 0 to 100 %|
+
+## Delay
+
+
+### STANDARD
+
+|Offset|Frame|CC|Parameter|Encoding and values|
+|---:|---:|---:|---|---|
+|40|49|13|STRUCTURE|Enum · STANDARD, MULTI TAP, MULTI FILTER, POLY, REVERSE, SERIES|
+|42|51|119|HALF SPEED|Enum · OFF, ON|
+|43|52|19|FEEDBACK|Mid · 0 to 100 %|
+|44|53|20|CROSSFEED|Mid · 0 to 100 %|
+|85|94|17|LEFT DIV|Enum · OFF, WHOLE, DOTTED HALF, HALF, TRIPLET HALF, DOTTED QTR, QUARTER, TRIPLET QTR, DOTTED 8TH, EIGHTH, TRIPLET 8TH, DOTTED 16TH, SIXTEENTH, TRIPLET 16TH, DOTTED 32ND, 32ND, TRIPLET 32ND|
+|86|95|121|MIDI CLOCK|Enum · USE GLOBAL, FORCE LISTEN, FORCE IGNORE|
+|87|96|18|RIGHT DIV|Enum · OFF, WHOLE, DOTTED HALF, HALF, TRIPLET HALF, DOTTED QTR, QUARTER, TRIPLET QTR, DOTTED 8TH, EIGHTH, TRIPLET 8TH, DOTTED 16TH, SIXTEENTH, TRIPLET 16TH, DOTTED 32ND, 32ND, TRIPLET 32ND|
+|90|99|16|TYPE|Enum · DIGITAL, BBD, MAGNETIC|
+|91|100|21|MOD|Mid · 0 to 100 %|
+|92|101|120|DAMPING|MidSeq · 0 to 100 % · 0 = STOCK|
+|193|202|15|TIME|Time · 8 bytes, ms|
+
+### MULTI TAP
+
+|Offset|Frame|CC|Parameter|Encoding and values|
+|---:|---:|---:|---|---|
+|40|49|13|STRUCTURE|Enum · STANDARD, MULTI TAP, MULTI FILTER, POLY, REVERSE, SERIES|
+|42|51|119|HALF SPEED|Enum · OFF, ON|
+|43|52|19|FEEDBACK|Mid · 0 to 100 %|
+|44|53|20|CROSSFEED|Mid · 0 to 100 %|
+|45|54|22|TAP 1|Mid · 0 to 100 %|
+|46|55|23|TAP 2|Mid · 0 to 100 %|
+|47|56|24|TAP 3|Mid · 0 to 100 %|
+|48|57|25|TAP 4|Mid · 0 to 100 %|
+|49|58|26|TAP 5|Mid · 0 to 100 %|
+|50|59|27|TAP 6|Mid · 0 to 100 %|
+|51|60|28|TAP 7|Mid · 0 to 100 %|
+|52|61|29|TAP 8|Mid · 0 to 100 %|
+|61|70|38|LEVEL 1|Mid · 0 to 100 %|
+|62|71|39|LEVEL 2|Mid · 0 to 100 %|
+|63|72|40|LEVEL 3|Mid · 0 to 100 %|
+|64|73|41|LEVEL 4|Mid · 0 to 100 %|
+|65|74|42|LEVEL 5|Mid · 0 to 100 %|
+|66|75|43|LEVEL 6|Mid · 0 to 100 %|
+|67|76|44|LEVEL 7|Mid · 0 to 100 %|
+|68|77|45|LEVEL 8|Mid · 0 to 100 %|
+|69|78|46|PAN 1|Mid · 0 to 100 %|
+|70|79|47|PAN 2|Mid · 0 to 100 %|
+|71|80|48|PAN 3|Mid · 0 to 100 %|
+|72|81|49|PAN 4|Mid · 0 to 100 %|
+|73|82|50|PAN 5|Mid · 0 to 100 %|
+|74|83|51|PAN 6|Mid · 0 to 100 %|
+|75|84|52|PAN 7|Mid · 0 to 100 %|
+|76|85|53|PAN 8|Mid · 0 to 100 %|
+|85|94|17|LEFT DIV|Enum · OFF, WHOLE, DOTTED HALF, HALF, TRIPLET HALF, DOTTED QTR, QUARTER, TRIPLET QTR, DOTTED 8TH, EIGHTH, TRIPLET 8TH, DOTTED 16TH, SIXTEENTH, TRIPLET 16TH, DOTTED 32ND, 32ND, TRIPLET 32ND|
+|86|95|121|MIDI CLOCK|Enum · USE GLOBAL, FORCE LISTEN, FORCE IGNORE|
+|87|96|18|RIGHT DIV|Enum · OFF, WHOLE, DOTTED HALF, HALF, TRIPLET HALF, DOTTED QTR, QUARTER, TRIPLET QTR, DOTTED 8TH, EIGHTH, TRIPLET 8TH, DOTTED 16TH, SIXTEENTH, TRIPLET 16TH, DOTTED 32ND, 32ND, TRIPLET 32ND|
+|90|99|16|TYPE|Enum · DIGITAL, BBD, MAGNETIC|
+|91|100|21|MOD|Mid · 0 to 100 %|
+|92|101|120|DAMPING|MidSeq · 0 to 100 % · 0 = STOCK|
+|193|202|15|TIME|Time · 8 bytes, ms|
+
+### MULTI FILTER
+
+|Offset|Frame|CC|Parameter|Encoding and values|
+|---:|---:|---:|---|---|
+|40|49|13|STRUCTURE|Enum · STANDARD, MULTI TAP, MULTI FILTER, POLY, REVERSE, SERIES|
+|42|51|119|HALF SPEED|Enum · OFF, ON|
+|43|52|19|FEEDBACK|Mid · 0 to 100 %|
+|44|53|20|CROSSFEED|Mid · 0 to 100 %|
+|45|54|22|TAP 1|Mid · 0 to 100 %|
+|46|55|23|TAP 2|Mid · 0 to 100 %|
+|47|56|24|TAP 3|Mid · 0 to 100 %|
+|48|57|25|TAP 4|Mid · 0 to 100 %|
+|49|58|26|TAP 5|Mid · 0 to 100 %|
+|50|59|27|TAP 6|Mid · 0 to 100 %|
+|51|60|28|TAP 7|Mid · 0 to 100 %|
+|52|61|29|TAP 8|Mid · 0 to 100 %|
+|53|62|30|FILTER 1|Cube · 20 to 10000 Hz|
+|54|63|31|FILTER 2|Cube · 20 to 10000 Hz|
+|55|64|32|FILTER 3|Cube · 20 to 10000 Hz|
+|56|65|33|FILTER 4|Cube · 20 to 10000 Hz|
+|57|66|34|FILTER 5|Cube · 20 to 10000 Hz|
+|58|67|35|FILTER 6|Cube · 20 to 10000 Hz|
+|59|68|36|FILTER 7|Cube · 20 to 10000 Hz|
+|60|69|37|FILTER 8|Cube · 20 to 10000 Hz|
+|61|70|38|LEVEL 1|Mid · 0 to 100 %|
+|62|71|39|LEVEL 2|Mid · 0 to 100 %|
+|63|72|40|LEVEL 3|Mid · 0 to 100 %|
+|64|73|41|LEVEL 4|Mid · 0 to 100 %|
+|65|74|42|LEVEL 5|Mid · 0 to 100 %|
+|66|75|43|LEVEL 6|Mid · 0 to 100 %|
+|67|76|44|LEVEL 7|Mid · 0 to 100 %|
+|68|77|45|LEVEL 8|Mid · 0 to 100 %|
+|69|78|46|PAN 1|Mid · 0 to 100 %|
+|70|79|47|PAN 2|Mid · 0 to 100 %|
+|71|80|48|PAN 3|Mid · 0 to 100 %|
+|72|81|49|PAN 4|Mid · 0 to 100 %|
+|73|82|50|PAN 5|Mid · 0 to 100 %|
+|74|83|51|PAN 6|Mid · 0 to 100 %|
+|75|84|52|PAN 7|Mid · 0 to 100 %|
+|76|85|53|PAN 8|Mid · 0 to 100 %|
+|77|86|54|Q 1|Step · 0.5 to 10 |
+|78|87|55|Q 2|Step · 0.5 to 10 |
+|79|88|56|Q 3|Step · 0.5 to 10 |
+|80|89|57|Q 4|Step · 0.5 to 10 |
+|81|90|58|Q 5|Step · 0.5 to 10 |
+|82|91|59|Q 6|Step · 0.5 to 10 |
+|83|92|60|Q 7|Step · 0.5 to 10 |
+|84|93|61|Q 8|Step · 0.5 to 10 |
+|85|94|17|LEFT DIV|Enum · OFF, WHOLE, DOTTED HALF, HALF, TRIPLET HALF, DOTTED QTR, QUARTER, TRIPLET QTR, DOTTED 8TH, EIGHTH, TRIPLET 8TH, DOTTED 16TH, SIXTEENTH, TRIPLET 16TH, DOTTED 32ND, 32ND, TRIPLET 32ND|
+|86|95|121|MIDI CLOCK|Enum · USE GLOBAL, FORCE LISTEN, FORCE IGNORE|
+|87|96|18|RIGHT DIV|Enum · OFF, WHOLE, DOTTED HALF, HALF, TRIPLET HALF, DOTTED QTR, QUARTER, TRIPLET QTR, DOTTED 8TH, EIGHTH, TRIPLET 8TH, DOTTED 16TH, SIXTEENTH, TRIPLET 16TH, DOTTED 32ND, 32ND, TRIPLET 32ND|
+|90|99|16|TYPE|Enum · DIGITAL, BBD, MAGNETIC|
+|91|100|21|MOD|Mid · 0 to 100 %|
+|92|101|120|DAMPING|MidSeq · 0 to 100 % · 0 = STOCK|
+|193|202|15|TIME|Time · 8 bytes, ms|
+
+### POLY
+
+|Offset|Frame|CC|Parameter|Encoding and values|
+|---:|---:|---:|---|---|
+|40|49|13|STRUCTURE|Enum · STANDARD, MULTI TAP, MULTI FILTER, POLY, REVERSE, SERIES|
+|42|51|119|HALF SPEED|Enum · OFF, ON|
+|43|52|19|FEEDBACK|Mid · 0 to 100 %|
+|44|53|20|CROSSFEED|Mid · 0 to 100 %|
+|45|54|22|MULTIPLY|Enum · 1 TAP, 2 TAPS, 3 TAPS, 4 TAPS, 5 TAPS, 6 TAPS|
+|46|55|23|DIMENSION|Mid · 0 to 100 %|
+|47|56|24|LEVEL|MidSeq · 0 to 100 % · 0 = AUTO|
+|48|57|25|LEFT MOD|Enum · OFF, SLOW & SHALLOW, MED & SHALLOW, MED & WIDE, FAST & SHALLOW, FAST & WIDE, 24 Hz FM, 48 Hz FM, 96 Hz FM, m2 DWN & M2 UP, OCT DWN & m3 UP, 5th DWN & 4th UP, TREMOLO 4th UP, OCT DWN & 5th UP, 5th DWN & OCT UP, OCTAVE DWN & UP|
+|49|58|26|RIGHT MOD|Enum · OFF, SLOW & SHALLOW, MED & SHALLOW, MED & WIDE, FAST & SHALLOW, FAST & WIDE, 24 Hz FM, 48 Hz FM, 96 Hz FM, m2 DWN & M2 UP, OCT DWN & m3 UP, 5th DWN & 4th UP, TREMOLO 4th UP, OCT DWN & 5th UP, 5th DWN & OCT UP, OCTAVE DWN & UP|
+|85|94|17|LEFT DIV|Enum · OFF, WHOLE, DOTTED HALF, HALF, TRIPLET HALF, DOTTED QTR, QUARTER, TRIPLET QTR, DOTTED 8TH, EIGHTH, TRIPLET 8TH, DOTTED 16TH, SIXTEENTH, TRIPLET 16TH, DOTTED 32ND, 32ND, TRIPLET 32ND|
+|86|95|121|MIDI CLOCK|Enum · USE GLOBAL, FORCE LISTEN, FORCE IGNORE|
+|87|96|18|RIGHT DIV|Enum · OFF, WHOLE, DOTTED HALF, HALF, TRIPLET HALF, DOTTED QTR, QUARTER, TRIPLET QTR, DOTTED 8TH, EIGHTH, TRIPLET 8TH, DOTTED 16TH, SIXTEENTH, TRIPLET 16TH, DOTTED 32ND, 32ND, TRIPLET 32ND|
+|90|99|16|TYPE|Enum · DIGITAL, BBD, MAGNETIC|
+|91|100|21|MOD|Mid · 0 to 100 %|
+|92|101|120|DAMPING|MidSeq · 0 to 100 % · 0 = STOCK|
+|193|202|15|TIME|Time · 8 bytes, ms|
+
+### REVERSE
+
+|Offset|Frame|CC|Parameter|Encoding and values|
+|---:|---:|---:|---|---|
+|40|49|13|STRUCTURE|Enum · STANDARD, MULTI TAP, MULTI FILTER, POLY, REVERSE, SERIES|
+|42|51|119|HALF SPEED|Enum · OFF, ON|
+|43|52|19|FEEDBACK|Mid · 0 to 100 %|
+|44|53|20|CROSSFEED|Mid · 0 to 100 %|
+|85|94|17|LEFT DIV|Enum · OFF, WHOLE, DOTTED HALF, HALF, TRIPLET HALF, DOTTED QTR, QUARTER, TRIPLET QTR, DOTTED 8TH, EIGHTH, TRIPLET 8TH, DOTTED 16TH, SIXTEENTH, TRIPLET 16TH, DOTTED 32ND, 32ND, TRIPLET 32ND|
+|86|95|121|MIDI CLOCK|Enum · USE GLOBAL, FORCE LISTEN, FORCE IGNORE|
+|87|96|18|RIGHT DIV|Enum · OFF, WHOLE, DOTTED HALF, HALF, TRIPLET HALF, DOTTED QTR, QUARTER, TRIPLET QTR, DOTTED 8TH, EIGHTH, TRIPLET 8TH, DOTTED 16TH, SIXTEENTH, TRIPLET 16TH, DOTTED 32ND, 32ND, TRIPLET 32ND|
+|90|99|16|TYPE|Enum · DIGITAL, BBD, MAGNETIC|
+|91|100|21|MOD|Mid · 0 to 100 %|
+|92|101|120|DAMPING|MidSeq · 0 to 100 % · 0 = STOCK|
+|193|202|15|TIME|Time · 8 bytes, ms|
+
+### SERIES
+
+|Offset|Frame|CC|Parameter|Encoding and values|
+|---:|---:|---:|---|---|
+|40|49|13|STRUCTURE|Enum · STANDARD, MULTI TAP, MULTI FILTER, POLY, REVERSE, SERIES|
+|42|51|119|HALF SPEED|Enum · OFF, ON|
+|43|52|19|FDBK 1|Mid · 0 to 100 %|
+|44|53|20|CROSSFEED|Mid · 0 to 100 %|
+|45|54|22|FDBK 2|Mid · 0 to 100 %|
+|46|55|23|MID MIX|Mid · 0 to 100 %|
+|47|56|24|L DIV 2|Enum · OFF, WHOLE, DOTTED HALF, HALF, TRIPLET HALF, DOTTED QTR, QUARTER, TRIPLET QTR, DOTTED 8TH, EIGHTH, TRIPLET 8TH, DOTTED 16TH, SIXTEENTH, TRIPLET 16TH, DOTTED 32ND, 32ND, TRIPLET 32ND|
+|48|57|25|R DIV 2|Enum · OFF, WHOLE, DOTTED HALF, HALF, TRIPLET HALF, DOTTED QTR, QUARTER, TRIPLET QTR, DOTTED 8TH, EIGHTH, TRIPLET 8TH, DOTTED 16TH, SIXTEENTH, TRIPLET 16TH, DOTTED 32ND, 32ND, TRIPLET 32ND|
+|85|94|17|L DIV 1|Enum · OFF, WHOLE, DOTTED HALF, HALF, TRIPLET HALF, DOTTED QTR, QUARTER, TRIPLET QTR, DOTTED 8TH, EIGHTH, TRIPLET 8TH, DOTTED 16TH, SIXTEENTH, TRIPLET 16TH, DOTTED 32ND, 32ND, TRIPLET 32ND|
+|86|95|121|MIDI CLOCK|Enum · USE GLOBAL, FORCE LISTEN, FORCE IGNORE|
+|87|96|18|R DIV 1|Enum · OFF, WHOLE, DOTTED HALF, HALF, TRIPLET HALF, DOTTED QTR, QUARTER, TRIPLET QTR, DOTTED 8TH, EIGHTH, TRIPLET 8TH, DOTTED 16TH, SIXTEENTH, TRIPLET 16TH, DOTTED 32ND, 32ND, TRIPLET 32ND|
+|90|99|16|TYPE|Enum · DIGITAL, BBD, MAGNETIC|
+|91|100|21|MOD|Mid · 0 to 100 %|
+|92|101|120|DAMPING|MidSeq · 0 to 100 % · 0 = STOCK|
+|193|202|15|TIME|Time · 8 bytes, ms|
+
+## Filter
+
+
+### OFF
+
+|Offset|Frame|CC|Parameter|Encoding and values|
+|---:|---:|---:|---|---|
+|24|33|78|TYPE|Enum · OFF, LADDER, STATE VAR, COMB, PARAMETRIC|
+
+### LADDER
+
+|Offset|Frame|CC|Parameter|Encoding and values|
+|---:|---:|---:|---|---|
+|24|33|78|TYPE|Enum · OFF, LADDER, STATE VAR, COMB, PARAMETRIC|
+|25|34|79|LOCATION|Enum · PRE+DRY, PRE, FEEDBACK LOOP, POST|
+|26|35|80|FREQUENCY|Cube · 20 to 15000 Hz|
+|27|36|81|RESONANCE|Step · 0.5 to 10 |
+|28|37|82|TOPOLOGY|Enum · LOWPASS, BANDPASS, HIGHPASS|
+|29|38|83|SPREAD|Mid · 0 to 100 %|
+
+### STATE VAR
+
+|Offset|Frame|CC|Parameter|Encoding and values|
+|---:|---:|---:|---|---|
+|24|33|78|TYPE|Enum · OFF, LADDER, STATE VAR, COMB, PARAMETRIC|
+|25|34|79|LOCATION|Enum · PRE+DRY, PRE, FEEDBACK LOOP, POST|
+|26|35|80|FREQUENCY|Cube · 20 to 10000 Hz|
+|27|36|81|RESONANCE|Step · 0.5 to 10 |
+|28|37|82|TOPOLOGY|Enum · LOWPASS, BANDPASS, HIGHPASS|
+|29|38|83|SPREAD|Mid · 0 to 100 %|
+
+### COMB
+
+|Offset|Frame|CC|Parameter|Encoding and values|
+|---:|---:|---:|---|---|
+|24|33|78|TYPE|Enum · OFF, LADDER, STATE VAR, COMB, PARAMETRIC|
+|25|34|79|LOCATION|Enum · PRE+DRY, PRE, FEEDBACK LOOP, POST|
+|26|35|80|DEPTH|Linear · 20 to 0 ms|
+|27|36|81|RESONANCE|Mid · -100 to 100 %|
+|28|37|82|LEVEL|Linear · -80 to 0 dB|
+|29|38|83|SPREAD|Mid · 0 to 100 %|
+
+### PARAMETRIC
+
+|Offset|Frame|CC|Parameter|Encoding and values|
+|---:|---:|---:|---|---|
+|24|33|78|TYPE|Enum · OFF, LADDER, STATE VAR, COMB, PARAMETRIC|
+|25|34|79|LOCATION|Enum · PRE+DRY, PRE, FEEDBACK LOOP, POST|
+|26|35|80|FREQUENCY|Cube · 40 to 5000 Hz|
+|27|36|81|RESONANCE|Step · 0.5 to 10 |
+|28|37|82|TOPOLOGY|Enum · LOWPASS, BANDPASS, HIGHPASS|
+|29|38|83|GAIN|Mid · -10 to 10 dB|
+
+## Pitch
+
+
+### OFF
+
+|Offset|Frame|CC|Parameter|Encoding and values|
+|---:|---:|---:|---|---|
+|8|17|70|TYPE|Enum · OFF, POLY CHROMA, HARMONY, MICRO TUNE, MONO CHROMA, LO-FI|
+
+### POLY CHROMA
+
+|Offset|Frame|CC|Parameter|Encoding and values|
+|---:|---:|---:|---|---|
+|8|17|70|TYPE|Enum · OFF, POLY CHROMA, HARMONY, MICRO TUNE, MONO CHROMA, LO-FI|
+|9|18|71|LOCATION|Enum · PRE+DRY, PRE, FEEDBACK LOOP, POST|
+|10|19|72|PITCH|12Root2 · -12 to 12 m2|
+|12|21|74|MIX|Mid · 0 to 100 %|
+
+### HARMONY
+
+|Offset|Frame|CC|Parameter|Encoding and values|
+|---:|---:|---:|---|---|
+|8|17|70|TYPE|Enum · OFF, POLY CHROMA, HARMONY, MICRO TUNE, MONO CHROMA, LO-FI|
+|9|18|71|LOCATION|Enum · PRE+DRY, PRE, FEEDBACK LOOP, POST|
+|10|19|72|PITCH L|Enum · -2 OCT, -OCT, -7th, -6th, -5th, -4th, -3rd, -2nd, 0, 2nd, 3rd, 4th, 5th, 6th, 7th, +OCT, +2 OCT|
+|11|20|73|PITCH R|Enum · -2 OCT, -OCT, -7th, -6th, -5th, -4th, -3rd, -2nd, 0, 2nd, 3rd, 4th, 5th, 6th, 7th, +OCT, +2 OCT|
+|12|21|74|MIX|Mid · 0 to 100 %|
+|13|22|75|KEY|Enum · C, Db, D, Eb, E, F, Gb, G, Ab, A, Bb, B|
+|14|23|76|SCALE|Enum · MAJOR, MINOR, MELODIC MINOR, HARMONIC MINOR, DOUBLE HARMONIC, LYDIAN PENTA, PENTATONIC|
+|15|24|77|GLIDE|Enum · OFF, ON|
+
+### MICRO TUNE
+
+|Offset|Frame|CC|Parameter|Encoding and values|
+|---:|---:|---:|---|---|
+|8|17|70|TYPE|Enum · OFF, POLY CHROMA, HARMONY, MICRO TUNE, MONO CHROMA, LO-FI|
+|9|18|71|LOCATION|Enum · PRE+DRY, PRE, FEEDBACK LOOP, POST|
+|10|19|72|PITCH L|Mid · -50 to 50 cents|
+|11|20|73|PITCH R|Mid · -50 to 50 cents|
+|12|21|74|MIX|Mid · 0 to 100 %|
+
+### MONO CHROMA
+
+|Offset|Frame|CC|Parameter|Encoding and values|
+|---:|---:|---:|---|---|
+|8|17|70|TYPE|Enum · OFF, POLY CHROMA, HARMONY, MICRO TUNE, MONO CHROMA, LO-FI|
+|9|18|71|LOCATION|Enum · PRE+DRY, PRE, FEEDBACK LOOP, POST|
+|10|19|72|PITCH L|Enum · -24 m2, -12 m2, -11 m2, -10 m2, -9 m2, -8 m2, -7 m2, -6 m2, -5 m2, -4 m2, -3 m2, -2 m2, -1 m2, UNISON, 1 m2, 2 m2, 3 m2, 4 m2, 5 m2, 6 m2, 7 m2, 8 m2, 9 m2, 10 m2, 11 m2, 12 m2, 24 m2|
+|11|20|73|PITCH R|Enum · -24 m2, -12 m2, -11 m2, -10 m2, -9 m2, -8 m2, -7 m2, -6 m2, -5 m2, -4 m2, -3 m2, -2 m2, -1 m2, UNISON, 1 m2, 2 m2, 3 m2, 4 m2, 5 m2, 6 m2, 7 m2, 8 m2, 9 m2, 10 m2, 11 m2, 12 m2, 24 m2|
+|12|21|74|MIX|Mid · 0 to 100 %|
+|15|24|77|GLIDE|Enum · OFF, ON|
+
+### LO-FI
+
+|Offset|Frame|CC|Parameter|Encoding and values|
+|---:|---:|---:|---|---|
+|8|17|70|TYPE|Enum · OFF, POLY CHROMA, HARMONY, MICRO TUNE, MONO CHROMA, LO-FI|
+|9|18|71|LOCATION|Enum · PRE+DRY, PRE, FEEDBACK LOOP, POST|
+|10|19|72|PITCH L|12Root2 · -12 to 12 m2|
+|11|20|73|PITCH R|12Root2 · -12 to 12 m2|
+|12|21|74|MIX|Mid · 0 to 100 %|
+
+## Dynamics
+
+
+### OFF
+
+|Offset|Frame|CC|Parameter|Encoding and values|
+|---:|---:|---:|---|---|
+|0|9|62|TYPE|Enum · OFF, COMPRESSOR, SWELL, DIFFUSION, LIMITER|
+
+### COMPRESSOR
+
+|Offset|Frame|CC|Parameter|Encoding and values|
+|---:|---:|---:|---|---|
+|0|9|62|TYPE|Enum · OFF, COMPRESSOR, SWELL, DIFFUSION, LIMITER|
+|1|10|63|LOCATION|Enum · PRE+DRY, PRE, FEEDBACK LOOP, POST|
+|2|11|64|THRESHOLD|Linear · -65 to 0 dB|
+|3|12|65|RATIO|Linear · 1 to 40 :1|
+|4|13|66|GAIN|Linear · 0 to 20 dB|
+|5|14|67|ATTACK|Enum · FAST, MEDIUM, SLOW|
+|6|15|68|RELEASE|Enum · FAST, MEDIUM, SLOW|
+|7|16|69|MIX|Mid · 0 to 100 %|
+
+### SWELL
+
+|Offset|Frame|CC|Parameter|Encoding and values|
+|---:|---:|---:|---|---|
+|0|9|62|TYPE|Enum · OFF, COMPRESSOR, SWELL, DIFFUSION, LIMITER|
+|1|10|63|LOCATION|Enum · PRE+DRY, PRE, FEEDBACK LOOP, POST|
+|2|11|64|ATTACK|Linear · 10 to 1000 ms|
+|3|12|65|GAIN|Linear · 0 to 6 dB|
+
+### DIFFUSION
+
+|Offset|Frame|CC|Parameter|Encoding and values|
+|---:|---:|---:|---|---|
+|0|9|62|TYPE|Enum · OFF, COMPRESSOR, SWELL, DIFFUSION, LIMITER|
+|1|10|63|LOCATION|Enum · PRE+DRY, PRE, FEEDBACK LOOP, POST|
+|2|11|64|DENSITY|Mid · 0 to 100 %|
+|3|12|65|LPF|Quartic · 0 to 24000 Hz|
+
+### LIMITER
+
+|Offset|Frame|CC|Parameter|Encoding and values|
+|---:|---:|---:|---|---|
+|0|9|62|TYPE|Enum · OFF, COMPRESSOR, SWELL, DIFFUSION, LIMITER|
+|1|10|63|LOCATION|Enum · PRE+DRY, PRE, FEEDBACK LOOP, POST|
+|2|11|64|THRESHOLD|Linear · -65 to 0 dB|
+|4|13|66|GAIN|Linear · 0 to 20 dB|
+|6|15|68|RELEASE|Enum · FAST, MEDIUM, SLOW|
+
+## Modulation
+
+
+### OFF
+
+|Offset|Frame|CC|Parameter|Encoding and values|
+|---:|---:|---:|---|---|
+|32|41|86|TYPE|Enum · OFF, CHORUS, FLANGER, DYNAMIC FLANGER, CASSETTE, BARBERPOLE, GRANULIZE, RING MOD|
+
+### CHORUS
+
+|Offset|Frame|CC|Parameter|Encoding and values|
+|---:|---:|---:|---|---|
+|32|41|86|TYPE|Enum · OFF, CHORUS, FLANGER, DYNAMIC FLANGER, CASSETTE, BARBERPOLE, GRANULIZE, RING MOD|
+|33|42|87|LOCATION|Enum · PRE+DRY, PRE, FEEDBACK LOOP, POST|
+|34|43|88|SPEED|Square · 0 to 10 Hz|
+|35|44|89|DEPTH|Mid · 0 to 100 %|
+|38|47|92|MIX|Mid · 0 to 100 %|
+
+### FLANGER
+
+|Offset|Frame|CC|Parameter|Encoding and values|
+|---:|---:|---:|---|---|
+|32|41|86|TYPE|Enum · OFF, CHORUS, FLANGER, DYNAMIC FLANGER, CASSETTE, BARBERPOLE, GRANULIZE, RING MOD|
+|33|42|87|LOCATION|Enum · PRE+DRY, PRE, FEEDBACK LOOP, POST|
+|34|43|88|SPEED|Square · 0 to 10 Hz|
+|35|44|89|DEPTH|Mid · 0 to 100 %|
+|37|46|91|FEEDBACK|Mid · -100 to 100 %|
+|38|47|92|MIX|Mid · 0 to 100 %|
+
+### DYNAMIC FLANGER
+
+|Offset|Frame|CC|Parameter|Encoding and values|
+|---:|---:|---:|---|---|
+|32|41|86|TYPE|Enum · OFF, CHORUS, FLANGER, DYNAMIC FLANGER, CASSETTE, BARBERPOLE, GRANULIZE, RING MOD|
+|33|42|87|LOCATION|Enum · PRE+DRY, PRE, FEEDBACK LOOP, POST|
+|34|43|88|ATK SPEED|Mid · 0 to 100 %|
+|35|44|89|DEPTH|Mid · 0 to 100 %|
+|37|46|91|FEEDBACK|Mid · -100 to 100 %|
+|38|47|92|MIX|Mid · 0 to 100 %|
+|39|48|93|DIRECTION|Enum · UP, DOWN, BOTH|
+
+### CASSETTE
+
+|Offset|Frame|CC|Parameter|Encoding and values|
+|---:|---:|---:|---|---|
+|32|41|86|TYPE|Enum · OFF, CHORUS, FLANGER, DYNAMIC FLANGER, CASSETTE, BARBERPOLE, GRANULIZE, RING MOD|
+|33|42|87|LOCATION|Enum · PRE+DRY, PRE, FEEDBACK LOOP, POST|
+|34|43|88|SLIP|Mid · 0 to 100 %|
+|35|44|89|CRINKLE|Mid · 0 to 100 %|
+|36|45|90|STATIC|Mid · 0 to 100 %|
+|37|46|91|HIGHS|Mid · 0 to 100 %|
+|38|47|92|MIX|Mid · 0 to 100 %|
+|39|48|93|LOWS|Mid · 0 to 100 %|
+
+### BARBERPOLE
+
+|Offset|Frame|CC|Parameter|Encoding and values|
+|---:|---:|---:|---|---|
+|32|41|86|TYPE|Enum · OFF, CHORUS, FLANGER, DYNAMIC FLANGER, CASSETTE, BARBERPOLE, GRANULIZE, RING MOD|
+|33|42|87|LOCATION|Enum · PRE+DRY, PRE, FEEDBACK LOOP, POST|
+|34|43|88|SPEED|Square · 0 to 10 Hz|
+|35|44|89|FEEDBACK|Mid · 0 to 100 %|
+|37|46|91|DIRECTION|Enum · UP, DOWN, BOTH|
+
+### GRANULIZE
+
+|Offset|Frame|CC|Parameter|Encoding and values|
+|---:|---:|---:|---|---|
+|32|41|86|TYPE|Enum · OFF, CHORUS, FLANGER, DYNAMIC FLANGER, CASSETTE, BARBERPOLE, GRANULIZE, RING MOD|
+|33|42|87|LOCATION|Enum · PRE+DRY, PRE, FEEDBACK LOOP, POST|
+|34|43|88|SIZE|Linear · 1 to 600 ms|
+|35|44|89|REPEATS|Linear · 0 to 50 |
+|36|45|90|SPREAD|Mid · 0 to 100 %|
+|37|46|91|DIRECTION|Enum · FWD, REV|
+
+### RING MOD
+
+|Offset|Frame|CC|Parameter|Encoding and values|
+|---:|---:|---:|---|---|
+|32|41|86|TYPE|Enum · OFF, CHORUS, FLANGER, DYNAMIC FLANGER, CASSETTE, BARBERPOLE, GRANULIZE, RING MOD|
+|33|42|87|LOCATION|Enum · PRE+DRY, PRE, FEEDBACK LOOP, POST|
+|34|43|88|FREQUENCY|ExpRM · 10 to 2400 Hz|
+|35|44|89|WAVESHAPE|Enum · SINE, SQUARE|
+|38|47|92|MIX|Mid · 0 to 100 %|
+
+## Mix
+
+
+### MIX
+
+|Offset|Frame|CC|Parameter|Encoding and values|
+|---:|---:|---:|---|---|
+|98|107|1|MIX|Mid · 0 to 100 %|
+|99|108|2|DRY TRIM|Mid · -100 to 100 %|
+|100|109|3|WET TRIM|Mid · -100 to 100 %|
+
+## Looper
+
+
+### LOOPER
+
+|Offset|Frame|CC|Parameter|Encoding and values|
+|---:|---:|---:|---|---|
+|106|115|94|LOCATION|Enum · PRE+DRY, PRE, FEEDBACK LOOP, POST, POST MIX|
+|107|116|95|LEVEL|Mid · 0 to 100 %|
+|108|117|96|FEEDBACK|Mid · 0 to 100 %|
+|109|118|97|LOOP FX 1|Enum · PLAY ONCE, RETRIGGER, EXP PEDAL WARP|
+|110|119|98|LOOP FX 2|Enum · REVERSE, HALF SPEED, HALF SPEED / REV|
+|111|120|104|QUANTIZE|Enum · OFF, ON|
+
+## Modifiers
+
+
+### MODIFIERS
+
+|Offset|Frame|CC|Parameter|Encoding and values|
+|---:|---:|---:|---|---|
+|116|125|—|SEQ MODE|Enum · ONCE, TRIGGER, FREE|
+|123|132|—|HOLD ATTACK|Square · 0.01 to 2 sec|
+|124|133|—|HOLD DECAY|Square · 0.01 to 2 sec|
+|125|134|—|HOLD MIN|Mid · 0 to 100 %|
+|126|135|—|HOLD MAX|Mid · 0 to 100 %|
+|127|136|—|HOLD ASSIGN|Target ID|
+|128|137|—|LFO A SPEED|Linear · 0 to 10 Hz|
+|129|138|—|LFO A DIV|Enum · OFF, WHOLE, DOTTED HALF, HALF, TRIPLET HALF, DOTTED QTR, QUARTER, TRIPLET QTR, DOTTED 8TH, EIGHTH, TRIPLET 8TH, DOTTED 16TH, SIXTEENTH, TRIPLET 16TH, DOTTED 32ND, 32ND, TRIPLET 32ND|
+|130|139|—|LFO A SHAPE|Enum · RAMP UP, RAMP DWN, TRIANGLE, SINE, SQUARE, 3STEP UP, 3STEP DWN, 4STEP UP, 4STEP DWN|
+|131|140|—|LFO A MIN|Mid · 0 to 100 %|
+|132|141|—|LFO A MAX|Mid · 0 to 100 %|
+|133|142|—|LFO A ASSIGN|Target ID|
+|134|143|—|LFO B SPEED|Linear · 0 to 10 Hz|
+|135|144|—|LFO B DIV|Enum · OFF, WHOLE, DOTTED HALF, HALF, TRIPLET HALF, DOTTED QTR, QUARTER, TRIPLET QTR, DOTTED 8TH, EIGHTH, TRIPLET 8TH, DOTTED 16TH, SIXTEENTH, TRIPLET 16TH, DOTTED 32ND, 32ND, TRIPLET 32ND|
+|136|145|—|LFO B SHAPE|Enum · RAMP UP, RAMP DWN, TRIANGLE, SINE, SQUARE, 3STEP UP, 3STEP DWN, 4STEP UP, 4STEP DWN|
+|137|146|—|LFO B MIN|Mid · 0 to 100 %|
+|138|147|—|LFO B MAX|Mid · 0 to 100 %|
+|139|148|—|LFO B ASSIGN|Target ID|
+|140|149|—|S&H SPEED|Linear · 0 to 10 Hz|
+|141|150|—|S&H DIV|Enum · OFF, WHOLE, DOTTED HALF, HALF, TRIPLET HALF, DOTTED QTR, QUARTER, TRIPLET QTR, DOTTED 8TH, EIGHTH, TRIPLET 8TH, DOTTED 16TH, SIXTEENTH, TRIPLET 16TH, DOTTED 32ND, 32ND, TRIPLET 32ND|
+|142|151|—|S&H MIN|Mid · 0 to 100 %|
+|143|152|—|S&H MAX|Mid · 0 to 100 %|
+|144|153|—|S&H ASSIGN|Target ID|
+|145|154|—|ENV ATTACK|Invert · 10 to 0.1 sec|
+|146|155|—|ENV DECAY|Invert · 10 to 0.1 sec · 127 = INFINITY|
+|147|156|—|ENV SHAPE|Enum · LINEAR, EXP, CLIPPED ATTACK|
+|148|157|—|ENV MIN|Mid · 0 to 100 %|
+|149|158|—|ENV MAX|Mid · 0 to 100 %|
+|150|159|—|ENV ASSIGN|Target ID|
+|151|160|—|SEQ SPEED|Linear · 0 to 10 Hz|
+|152|161|—|SEQ DIV|Enum · OFF, WHOLE, DOTTED HALF, HALF, TRIPLET HALF, DOTTED QTR, QUARTER, TRIPLET QTR, DOTTED 8TH, EIGHTH, TRIPLET 8TH, DOTTED 16TH, SIXTEENTH, TRIPLET 16TH, DOTTED 32ND, 32ND, TRIPLET 32ND|
+|153|162|—|SEQ STEP 1|MidSeq · 0 to 100 % · 0 = SKIP|
+|154|163|—|SEQ STEP 2|MidSeq · 0 to 100 % · 0 = SKIP|
+|155|164|—|SEQ STEP 3|MidSeq · 0 to 100 % · 0 = SKIP|
+|156|165|—|SEQ STEP 4|MidSeq · 0 to 100 % · 0 = SKIP|
+|157|166|—|SEQ STEP 5|MidSeq · 0 to 100 % · 0 = SKIP|
+|158|167|—|SEQ STEP 6|MidSeq · 0 to 100 % · 0 = SKIP|
+|159|168|—|SEQ STEP 7|MidSeq · 0 to 100 % · 0 = SKIP|
+|160|169|—|SEQ STEP 8|MidSeq · 0 to 100 % · 0 = SKIP|
+|161|170|—|SEQ STEP 9|MidSeq · 0 to 100 % · 0 = SKIP|
+|162|171|—|SEQ STEP 10|MidSeq · 0 to 100 % · 0 = SKIP|
+|163|172|—|SEQ STEP 11|MidSeq · 0 to 100 % · 0 = SKIP|
+|164|173|—|SEQ STEP 12|MidSeq · 0 to 100 % · 0 = SKIP|
+|165|174|—|SEQ STEP 13|MidSeq · 0 to 100 % · 0 = SKIP|
+|166|175|—|SEQ STEP 14|MidSeq · 0 to 100 % · 0 = SKIP|
+|167|176|—|SEQ STEP 15|MidSeq · 0 to 100 % · 0 = SKIP|
+|168|177|—|SEQ STEP 16|MidSeq · 0 to 100 % · 0 = SKIP|
+|169|178|—|SEQ ASSIGN|Target ID|
+
+## Exp
+
+
+### EXP
+
+|Offset|Frame|CC|Parameter|Encoding and values|
+|---:|---:|---:|---|---|
+|117|126|—|EXP A SOURCE|Enum · EXP PEDAL, LFO A, LFO B, S&H, ENV, HOLD, SEQ|
+|118|127|—|EXP B SOURCE|Enum · EXP PEDAL, LFO A, LFO B, S&H, ENV, HOLD, SEQ|
+|119|128|—|EXP C SOURCE|Enum · EXP PEDAL, LFO A, LFO B, S&H, ENV, HOLD, SEQ|
+|120|129|—|EXP D SOURCE|Enum · EXP PEDAL, LFO A, LFO B, S&H, ENV, HOLD, SEQ|
+|121|130|—|EXP E SOURCE|Enum · EXP PEDAL, LFO A, LFO B, S&H, ENV, HOLD, SEQ|
+|122|131|—|EXP F SOURCE|Enum · EXP PEDAL, LFO A, LFO B, S&H, ENV, HOLD, SEQ|
+|170|179|—|EXP A MIN|Mid · 0 to 100 %|
+|171|180|—|EXP A MAX|Mid · 0 to 100 %|
+|172|181|—|EXP A ASSIGN|Target ID|
+|173|182|—|EXP B MIN|Mid · 0 to 100 %|
+|174|183|—|EXP B MAX|Mid · 0 to 100 %|
+|175|184|—|EXP B ASSIGN|Target ID|
+|176|185|—|EXP C MIN|Mid · 0 to 100 %|
+|177|186|—|EXP C MAX|Mid · 0 to 100 %|
+|178|187|—|EXP C ASSIGN|Target ID|
+|179|188|—|EXP D MIN|Mid · 0 to 100 %|
+|180|189|—|EXP D MAX|Mid · 0 to 100 %|
+|181|190|—|EXP D ASSIGN|Target ID|
+|182|191|—|EXP E MIN|Mid · 0 to 100 %|
+|183|192|—|EXP E MAX|Mid · 0 to 100 %|
+|184|193|—|EXP E ASSIGN|Target ID|
+|185|194|—|EXP F MIN|Mid · 0 to 100 %|
+|186|195|—|EXP F MAX|Mid · 0 to 100 %|
+|187|196|—|EXP F ASSIGN|Target ID|

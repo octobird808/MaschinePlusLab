@@ -1,5 +1,11 @@
 # Maschine+ Lab auf Deutsch
 
+## LVX Control 1.0.0 · OctobirdFX
+
+Steuere das Meris LVX auf Maschine+ als Instrument oder Stereo-Effekt. Das Panel folgt den Presetwechseln am Pedal und bietet Zugriff auf die Modifier, den 16-Step-Sequencer und sechs Expression-Zuordnungen.
+
+[**LVX Control 1.0.0 herunterladen (ZIP)**](https://github.com/octobird808/MaschinePlusLab/releases/download/lvx-control-v1.0.0/LVX-Control-1.0.0-MaschinePlus.zip) · [Installation](LVX-Control-DE.md) · [SysEx-Referenz (EN)](LVX-SYSEX.md) · [Parametertabellen](LVX-PARAMETERS.md) · [CSV](LVX-PARAMETERS.csv)
+
 ## PILL-X-STRETCH 1.0.0 · OctobirdFX
 
 **PILL-X-STRETCH ist eine Portierung von [PaulXStretch](https://sonosaurus.com/paulxstretch/) für Maschine+ Standalone durch OctobirdFX.** Nasca Octavian Paul entwickelte das ursprüngliche PaulStretch. Xenakios schuf darauf aufbauend PaulXStretch, das Jesse Chappell von [Sonosaurus](https://github.com/essej/paulxstretch) weiterentwickelt hat.
