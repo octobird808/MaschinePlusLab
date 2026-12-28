@@ -2,6 +2,14 @@
 
 Independent field notes for musicians and AI assistants working with Native Instruments Maschine+ in standalone mode. [Deutsch](DE.md)
 
+## MidiPatch 1.1.0 · OctobirdFX
+
+Keep an external sequencer playing a synth while you record drums in another Group. With native Maschine+ routing, incoming notes can end up in the take or shift focus to another Sound. MidiPatch routes external MIDI independently of recording. **Rec Arm** hands the route back to Maschine+ when you want to record it. For internal pads, **Pause on Rec** temporarily silences the route during recording.
+
+[**Download MidiPatch 1.1.0 for Maschine+ (ZIP)**](https://github.com/octobird808/MaschinePlusLab/releases/download/midipatch-v1.1.0/MidiPatch-1.1.0-MaschinePlus.zip) · [Installation and routing guide](MidiPatch-Guide.md)
+
+![MidiPatch on Maschine+ showing the eight encoders and a Hydrasynth target on channel 9](MidiPatch-panel.png)
+
 ## LVX Control 1.0.0 · OctobirdFX
 
 Control the Meris LVX from standalone Maschine+ as an instrument or a stereo effect. Follow preset changes on the pedal, edit the modulation sequencer and set up six expression lanes from the hardware panel.
@@ -26,7 +34,7 @@ Find **Default** under **User → Effects → PILL-X-STRETCH** using **Pitch →
 
 **First milestone** — TAL-NoiseMaker appeared in **User → Instruments → NoiseMaker** with artwork and playable presets. The hardware displayed waveform names, modulation destinations and switch states. The most useful diagnostic was to check scanning, loading, preset recall and artwork separately.
 
-**MidiPatch VST3 0.5.1 + panel 0.5.3** routes external MIDI and provides four shared virtual inputs. The [Lua integration](MIDIPATCH.md#lua-and-dynamic-port-selection) keeps the graphical Source and Target controls in sync with SETTINGS → MIDI. We verified the encoder behavior with an iConnectivity mio4. The external DIN path kept the drum group in focus during recording. Selective recording for internal sounds remains open. [Read the routing results](MIDIPATCH.md).
+[Earlier MidiPatch experiments](MIDIPATCH.md) document the DIN tests, virtual inputs and port selection. See the [1.1.0 guide](MidiPatch-Guide.md) for current behavior.
 
 | What are you trying to do? | Start here |
 |---|---|
@@ -47,7 +55,7 @@ Paste the repository URL followed by this prompt into an assistant with reposito
 
 One Maschine+ running NativeOS-MAS 2.4.0, Maschine 3.7.3 (R0), Linux x86_64, Advanced Features enabled. NoiseMaker tests used TAL-NoiseMaker 5.0.6 Linux VST3. Results apply to that combination. A desktop installation or another build may behave differently.
 
-The PILL-X-STRETCH download is available under Releases. Obtain third-party instruments and presets from their publishers. Keep an untouched copy of every original. This project is independent of Native Instruments, TAL and Ocean Swift.
+MidiPatch, LVX Control and PILL-X-STRETCH are available under Releases. Obtain third-party instruments and presets from their publishers. Keep an untouched copy of every original. This project is independent of Native Instruments, TAL and Ocean Swift.
 
 ## Contributing observations
 
